@@ -1,4 +1,4 @@
-# 🧪 Linux Security Suite (Burp Suite Pro Clone)
+# 🧪 Linux Security Suite
 
 A professional-grade security penetration testing suite built with Python and PySide6, featuring an authentic Burp Suite Professional aesthetic.
 
